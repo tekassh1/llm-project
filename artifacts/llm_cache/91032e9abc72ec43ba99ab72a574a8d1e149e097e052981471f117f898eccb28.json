@@ -1,0 +1,1 @@
+{"id": "chatcmpl-273", "object": "chat.completion", "created": 1795875643, "model": "qwen3:4b-instruct-2507-q4_K_M", "system_fingerprint": "fp_ollama", "choices": [{"index": 0, "message": {"role": "assistant", "content": "Деталь для ошибки E-17 на AR-210: P-1042B."}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 1337, "completion_tokens": 26, "total_tokens": 1363}}
